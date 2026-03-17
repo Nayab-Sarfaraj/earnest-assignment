@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+.turbo
+.DS_Store
+
+# env (never commit)
+backend/.env
+frontend/.env.local
+
+# prisma
+backend/prisma/migrations
+
+.env
